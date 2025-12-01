@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "RQfpH0TN2sY=",
+  "success": true,
+  "projectFilePath": "C:\\Development\\DIO\\dotnet-projects\\DioBank\\Dio.Bank\\Dio.Bank.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\lfunz\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512"
+  ],
+  "logs": []
+}
